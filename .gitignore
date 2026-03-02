@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# C++ / CMake (Сборка)
+build/
+out/
+bin/
+*.so
+*.dylib
+*.pyd
+*.o
+*.a
+
+# Qt / QML
+*.user
+*.user.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code (локальные настройки разработчика)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
